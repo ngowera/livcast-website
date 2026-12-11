@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-labelledby="title description">
+  <title id="title">LivCast Mini Pro screenshot placeholder</title>
+  <desc id="description">Replace with the corresponding cropped and optimized app screenshot.</desc>
+  <rect width="360" height="640" rx="38" fill="#17201d"/>
+  <rect x="14" y="14" width="332" height="612" rx="28" fill="#f4f6f3"/>
+  <rect x="126" y="28" width="108" height="7" rx="4" fill="#aab8ad"/>
+  <circle cx="180" cy="275" r="44" fill="#dce8df"/>
+  <path d="M180 248v54m-27-27h54" stroke="#147d73" stroke-width="8" stroke-linecap="round"/>
+  <text x="180" y="366" fill="#17201d" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Screenshot coming soon</text>
+  <text x="180" y="394" fill="#52615e" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">LivCast Mini Pro</text>
+</svg>
