@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://livcast.afrisoft.store/</loc>
+    <loc>https://livcast.afrisoft.online/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://livcast.afrisoft.store/livcast-mini-pro.html</loc>
+    <loc>https://livcast.afrisoft.online/livcast-mini-pro.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>https://livcast.afrisoft.online/terms</loc><changefreq>yearly</changefreq></url>
+  <url><loc>https://livcast.afrisoft.online/privacy</loc><changefreq>yearly</changefreq></url>
+  <url><loc>https://livcast.afrisoft.online/refunds</loc><changefreq>yearly</changefreq></url>
+  <url><loc>https://livcast.afrisoft.online/contact</loc><changefreq>monthly</changefreq></url>
 </urlset>
