@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090b0f">
-  <meta name="description" content="LivCast Mini Pro for Android and LivCast Studio for desktop offer separate tools for mobile camera production and desktop streaming.">
+  <meta name="description" content="LivCast Studio brings Android phones, supported DSLR, cinema and HD cameras, and church presentation tools into one desktop production.">
   <link rel="canonical" href="https://livcast.afrisoft.online/">
   <meta property="og:title" content="LivCast — Bring the room to everyone watching">
-  <meta property="og:description" content="LivCast Mini Pro turns Android phones into camera and director devices; LivCast Studio is a desktop production app.">
+  <meta property="og:description" content="Connect Android phone cameras and supported DSLR, cinema and HD cameras to LivCast Studio, with church presentation tools built into the production workflow.">
   <title>LivCast — Bring the room to everyone watching</title>
   <link rel="icon" href="assets/livcast-icon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -101,13 +101,37 @@
     .footer-community-link{display:inline-flex;min-height:44px;align-items:center;gap:8px;color:#c7d2bb;font-size:12px;font-weight:600}
     .footer-community-link img{width:30px;height:30px;border-radius:50%;object-fit:cover}
     .footer-community-link:hover{color:#fff}
-    .about-livcast{background:#182016;color:#f6f4ec}
-    .about-livcast .eyebrow{color:#d3dec7}
-    .about-livcast h2{max-width:740px;margin:0;font-size:clamp(38px,6vw,66px);line-height:1.04}
-    .about-livcast-copy{max-width:800px;margin:24px 0 0;color:#d2d0c7;font-size:16px;line-height:1.9}
-    .about-team{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-    .about-team span{padding:8px 12px;border:1px solid #ffffff24;border-radius:3px;color:#e3e8dc;font-size:12px}
-    @media(max-width:600px){.about-livcast-copy{font-size:15px}}
+    .why-livcast{background:#182016;color:#f6f4ec}
+    .why-livcast .eyebrow{color:#d3dec7}
+    .why-livcast-header{max-width:850px;margin-bottom:38px}
+    .why-livcast-header h2{max-width:820px;margin:0;font-size:clamp(38px,6vw,66px);line-height:1.04}
+    .why-livcast-intro{max-width:790px;margin:24px 0 0;padding-left:17px;border-left:3px solid #e5bf79;color:#d2d0c7;font-size:16px;line-height:1.85}
+    .why-benefits{display:grid;grid-template-columns:1fr;gap:13px;margin:0 0 76px}
+    .why-benefit{display:grid;grid-template-columns:44px minmax(0,1fr);gap:15px;min-width:0;padding:22px;border:1px solid #ffffff24;border-radius:8px;background:#ffffff06}
+    .why-benefit-icon{display:grid;width:42px;height:42px;place-items:center;border:1px solid #ffffff2b;border-radius:7px;color:#e5bf79}
+    .why-benefit-icon svg{width:23px;height:23px}
+    .why-benefit h3{margin:0 0 7px;font-size:19px;line-height:1.3}
+    .why-benefit p{margin:0;color:#d2d0c7;font-size:13px;line-height:1.75}
+    .why-comparison-heading{margin:0 0 8px;font-size:clamp(30px,4vw,42px);line-height:1.1}
+    .why-comparison-subheading{margin:0 0 22px;color:#d2d0c7;font-size:15px}
+    .why-comparison-grid{display:grid;grid-template-columns:1fr;gap:13px}
+    .why-comparison-card{min-width:0;padding:21px;border:1px solid #ffffff24;border-radius:8px;background:#ffffff06}
+    .why-comparison-card h3{margin:0;font-size:20px;line-height:1.35}
+    .why-comparison-toggle{display:flex;width:100%;align-items:center;justify-content:space-between;gap:14px;padding:0;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer}
+    .why-comparison-toggle:focus-visible{outline:2px solid #e5bf79;outline-offset:5px}
+    .why-comparison-toggle svg{width:20px;height:20px;flex:none;color:#e5bf79;transition:transform .2s}
+    .why-comparison-toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
+    .why-comparison-body{padding-top:17px}
+    .why-comparison-body[hidden]{display:none}
+    .why-comparison-details{display:grid;gap:14px;margin:0}
+    .why-comparison-details dt{color:#e5bf79;font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+    .why-comparison-details dd{margin:4px 0 0;color:#d2d0c7;font-size:12px;line-height:1.75}
+    .why-comparison-details a,.why-compare-note a{color:#f0d398;text-decoration:underline;text-underline-offset:3px}
+    .why-compare-note{margin:16px 0 0;color:#aeb8a5;font-size:10px;line-height:1.7}
+    .why-livcast-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:27px}
+    .why-origin-note{margin:42px 0 0;color:#aeb8a5;font-size:11px;line-height:1.6}
+    @media(min-width:701px){.why-benefits,.why-comparison-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.why-livcast-header{margin-bottom:30px}.why-livcast-header h2{font-size:42px}.why-livcast-intro{font-size:15px}.why-benefits{gap:10px;margin-bottom:58px}.why-benefit,.why-comparison-card{padding:18px}.why-benefit{grid-template-columns:38px minmax(0,1fr);gap:12px}.why-benefit-icon{width:38px;height:38px}.why-comparison-subheading{font-size:14px}.why-livcast-actions{align-items:stretch;flex-direction:column}.why-livcast-actions .button{width:100%}.why-origin-note{margin-top:32px}}
     /* Product family, destination strip and pricing */
     .nav{position:absolute}
     .hero h1{max-width:900px}
@@ -241,12 +265,12 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav"><div class="shell nav-inner">
     <a class="brand" href="#top" aria-label="LivCast home"><img src="assets/livcast-logo.png" alt="LivCast"></a>
-    <nav class="nav-links" aria-label="Main navigation"><a href="#studio">Studio</a><a href="#mini-pro">Mini Pro</a><a href="#plans">Studio plans</a><a href="#faq">Questions</a></nav>
+    <nav class="nav-links" aria-label="Main navigation"><a href="#studio">Studio</a><a href="#mini-pro">Mini Pro</a><a href="#why-livcast">Why LivCast</a><a href="#plans">Studio plans</a><a href="#faq">Questions</a></nav>
     <a class="button support nav-cta" href="/contact"><i class="fa-solid fa-heart"></i> Support LivCast</a>
     <a class="button outline nav-cta" href="#mini-pro">Mini Pro</a>
     <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
   </div></header>
-  <nav class="mobile-nav" aria-label="Mobile navigation"><a href="#studio">Studio</a><a href="#mini-pro">Mini Pro</a><a href="#plans">Studio plans</a><a href="#faq">Questions</a><a class="give-link" href="/contact">Support LivCast</a></nav>
+  <nav class="mobile-nav" aria-label="Mobile navigation"><a href="#studio">Studio</a><a href="#mini-pro">Mini Pro</a><a href="#why-livcast">Why LivCast</a><a href="#plans">Studio plans</a><a href="#faq">Questions</a><a class="give-link" href="/contact">Support LivCast</a></nav>
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
       <video class="hero-video" autoplay muted loop playsinline poster="assets/tab-church-director.jpg"><source src="assets/livcast-live-band.mp4" type="video/mp4"></video><div class="hero-shade"></div>
@@ -351,21 +375,21 @@
       </div>
     </section>
     <section class="section program-preview homepage-cases" id="program-preview" aria-labelledby="homepage-cases-title"><div class="shell"><header class="homepage-cases-head"><div><p class="eyebrow" id="homepage-cases-eyebrow">Wedding coverage</p><h2 class="homepage-cases-title" id="homepage-cases-title">Bring guests closer to the vows.</h2></div><p class="homepage-cases-intro" id="homepage-cases-intro">Add another camera position to the production, then let the director choose when that moment reaches the live program.</p></header><div class="homepage-cases-window" id="homepage-cases-window" role="region" aria-roledescription="carousel" aria-label="LivCast use cases"><div class="homepage-cases-track" id="homepage-cases-track"><article class="homepage-case" aria-label="Wedding coverage"><img src="assets/use-case-wedding-production.webp" alt="A wedding couple framed by a camera on a tripod" loading="lazy"><div class="homepage-case-copy"><p class="homepage-case-label">Weddings · Multi-camera production</p><h3>Keep the day in view.</h3><p>Capture the couple, the ceremony and the atmosphere. The director can choose the view that belongs in the live program.</p></div></article><article class="homepage-case" aria-label="Multi-camera interview"><img src="assets/use-case-multicamera-interview.webp" alt="A two-person interview filmed from three camera positions" loading="lazy"><div class="homepage-case-copy"><p class="homepage-case-label">Interviews · Studio</p><h3>Give every voice its angle.</h3><p>Bring several camera positions into one production, then let Studio shape the conversation for the people watching.</p></div></article><article class="homepage-case" aria-label="Volunteer camera operator"><img src="assets/use-case-volunteer-camera-operator.webp" alt="A volunteer camera operator coordinating a shot" loading="lazy"><div class="homepage-case-copy"><p class="homepage-case-label">Community events · Phone cameras</p><h3>Make room for another volunteer.</h3><p>A phone and a willing camera operator can add another view to a small team's production.</p></div></article></div></div><div class="homepage-cases-controls" aria-label="Use-case carousel controls"><button type="button" id="homepage-cases-prev" aria-label="Previous use case"><i class="fa-solid fa-arrow-left"></i></button><button type="button" id="homepage-cases-next" aria-label="Next use case"><i class="fa-solid fa-arrow-right"></i></button><div class="dots" id="homepage-cases-dots" aria-label="Choose a use case"></div><button type="button" class="pause" id="homepage-cases-pause" aria-pressed="false"><i class="fa-solid fa-pause"></i><span>Pause</span></button></div></div></section>
-    <section class="section story-intro" id="story"><div class="shell"><div><p class="eyebrow">A simple idea</p><h2>Make your online audience feel like they’re there.</h2></div><p>One phone can show the speaker. Another can catch the choir or congregation. LIVCAST connects those camera operators to a director, who chooses what the audience sees and sends the finished program live.</p></div></section>
+    <section class="section story-intro" id="story"><div class="shell"><div><p class="eyebrow">A simple idea</p><h2>Make your online audience feel like they’re there.</h2></div><p>Pair Android phones for extra camera angles, or connect supported DSLR, cinema and HD cameras directly to Studio over HDMI or USB-C with Ultra Plus. LIVCAST brings those views to a director, who chooses what the audience sees and sends the finished program live.</p></div></section>
     <section class="section journey"><div class="shell"><header class="journey-head"><div><p class="eyebrow">From setup to stream</p><h2 class="section-title">Three parts of the same show.</h2></div><p class="section-copy">LivCast Studio brings supported camera sources together on desktop, where the director shapes and streams the finished program.</p></header><div class="journey-list">
-      <article class="journey-step"><span class="step-no">01 — CAPTURE</span><h3>Put a phone on the scene.</h3><p>Connect supported cameras and video sources to the desktop production, then choose the angle that belongs in the program.</p></article>
+      <article class="journey-step"><span class="step-no">01 — CAPTURE</span><h3>Bring your cameras into Studio.</h3><p>Pair Android phones as camera sources, or connect supported DSLR, cinema and HD cameras over HDMI or USB-C with Ultra Plus.</p></article>
       <article class="journey-step"><span class="step-no">02 — DIRECT</span><h3>Choose what people see.</h3><p>The director selects a connected channel in Studio, follows the action and adds scripture, announcements or other graphics to the program.</p></article>
       <article class="journey-step"><span class="step-no">03 — SHARE</span><h3>Send the program live.</h3><p>Set the stream destination and key in Studio, then send the selected program to the platform where your audience is watching.</p></article>
     </div></div></section>
-    <section class="section apps" id="studio"><div class="shell"><header class="apps-head" id="apps"><p class="eyebrow">LivCast Studio · Desktop</p><h2 class="section-title">A desktop production studio for your whole show.</h2><p class="section-copy">Bring supported cameras and production tools together on your desktop, then shape and stream the finished program.</p></header><div class="app-pair">
-      <article class="app"><div class="app-name"><i class="fa-solid fa-desktop"></i><h3>LIVCAST Studio</h3></div><p class="app-tag">Desktop · Advanced production and streaming</p><p>Studio combines supported DSLR cameras and other desktop video sources. Prepare the program, manage audio and overlays, then stream to your selected destinations.</p></article>
+    <section class="section apps" id="studio"><div class="shell"><header class="apps-head" id="apps"><p class="eyebrow">LivCast Studio · Desktop</p><h2 class="section-title">A desktop production studio for your whole show.</h2><p class="section-copy">Bring Android phone feeds and supported cameras together on your desktop, then shape and stream the finished program.</p></header><div class="app-pair">
+      <article class="app"><div class="app-name"><i class="fa-solid fa-desktop"></i><h3>LIVCAST Studio</h3></div><p class="app-tag">Desktop · Advanced production and streaming</p><p>Studio combines Android phone feeds with supported DSLR, cinema and HD camera inputs. Ultra Plus connects supported cameras directly over HDMI or USB-C; some HDMI setups need compatible capture equipment. Prepare the program, manage audio and overlays, then stream to your selected destinations.</p></article>
       <article class="app"><div class="app-name"><i class="fa-solid fa-display"></i><h3>Liv-Praise</h3></div><p class="app-tag">Church projection · Included with Ultra</p><p>Developed by Afrisoft Group, Liv-Praise is dedicated church projection software for presenting lyrics, scripture and service content in the room. It will be included with Ultra at no extra charge.</p></article>
     </div></div></section>
 
     <section class="section plans" id="plans" aria-labelledby="plans-title"><div class="shell"><header class="plans-head"><div><p class="eyebrow">LivCast Studio · Desktop plans</p><h2 class="section-title" id="plans-title">Choose your desktop production plan.</h2></div><p class="section-copy">Basic, Ultra and Ultra Plus unlock Studio desktop production tools for your team.</p></header><div class="plans-currency"><span class="toggle-label">Currency</span><div class="currency-toggle" role="group" aria-label="Choose currency"><button type="button" data-currency="mwk" aria-pressed="true">MWK (Malawi)</button><button type="button" data-currency="usd" aria-pressed="false">USD (International)</button></div></div><div class="plans-table-wrap"><table class="plans-table"><thead><tr><th scope="col">Plan features</th><th scope="col">Basic</th><th scope="col">Ultra</th><th scope="col">Ultra Plus</th></tr></thead><tbody>
       <tr><th scope="row">Watermark<small>LivCast branding on your program</small></th><td>LivCast watermark shown</td><td>Watermark removed</td><td>Watermark removed</td></tr>
       <tr><th scope="row">Overlays and service graphics<small>Shape the look of your program</small></th><td>Not available in Studio</td><td>Custom overlays and service graphics</td><td>Everything in Ultra</td></tr>
-      <tr><th scope="row">DSLR and cinema camera inputs<small>Connect supported cameras directly to Studio</small></th><td>—</td><td>—</td><td>Included</td></tr>
+      <tr><th scope="row">DSLR, cinema and HD camera inputs<small>Connect supported cameras to Studio over HDMI or USB-C; some HDMI setups need capture equipment</small></th><td>—</td><td>—</td><td>Included</td></tr>
       <tr><th scope="row">Team messaging<small>Coordinate with camera operators during a service</small></th><td>—</td><td>—</td><td>Real-time text messaging</td></tr>
       <tr><th scope="row">Live output quality<small>Available program resolutions</small></th><td>Standard profile up to 720p</td><td>Standard profile up to 720p</td><td>Up to 1080p, including 720p</td></tr>
       <tr><th scope="row">Platform destinations<small>Platform presets and custom RTMP</small></th><td>Connect a destination</td><td>Connect destinations</td><td>Connect destinations</td></tr>
@@ -382,7 +406,7 @@
 
 
 
-      <details><summary>Can I connect DSLR or cinema cameras?</summary><p>Ultra Plus includes direct inputs for supported DSLR and cinema cameras. Camera compatibility and any required capture equipment depend on your setup.</p></details>
+      <details><summary>Can I connect DSLR, cinema or HD cameras?</summary><p>Yes. Ultra Plus supports direct camera inputs over HDMI or USB-C. Some HDMI cameras need a compatible capture card or other capture equipment, and supported models depend on what your computer recognizes as a camera input.</p></details>
       <details><summary>How many platforms can I stream to?</summary><p>LivCast Studio can send the Program output to up to six enabled destinations at once, including supported platform presets and custom RTMP. Your practical stream quality depends on your computer, network and the receiving platforms.</p></details>
 
       <details><summary>Which plans include Studio recording?</summary><p>Local Studio recording, whether you are live or offline, is included with Ultra and Ultra Plus.</p></details>
@@ -390,7 +414,106 @@
 
 
     </div></div></section>
-    <section class="section about-livcast" id="about-livcast"><div class="shell"><p class="eyebrow">Made in Malawi. Built to bring people closer.</p><h2>Local creativity, shared with the world.</h2><p class="about-livcast-copy">LIVCAST is a project by Afrisoft Group, a Malawian technology company. Over eight months of focused work, the team shaped LIVCAST into a stable live-production platform—bringing together mobile cameras, thoughtful direction and streaming tools so more communities can share their moments. The work is organized across dedicated departments, with each team contributing its skills to one shared vision: making meaningful live experiences easier to create and access.</p></div></section>
+    <section class="section why-livcast" id="why-livcast" aria-labelledby="why-livcast-title">
+      <div class="shell">
+        <header class="why-livcast-header">
+          <p class="eyebrow">Why LivCast</p>
+          <h2 id="why-livcast-title">Built for how churches and communities actually broadcast.</h2>
+          <p class="why-livcast-intro">LivCast Studio helps churches and communities bring their camera crew into one show, put service content on screen, and let the director shape what people see.</p>
+        </header>
+
+        <div class="why-benefits">
+          <article class="why-benefit">
+            <span class="why-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"></rect><circle cx="9.5" cy="12" r="2.5"></circle><path d="m16 10 5-3v10l-5-3"></path></svg></span>
+            <div><h3>Connect phones, DSLR and cinema cameras.</h3><p>Pair Android phones as remote camera sources. Ultra Plus connects supported DSLR, cinema and HD cameras directly to Studio over HDMI or USB-C. Some HDMI setups need compatible capture equipment.</p></div>
+          </article>
+          <article class="why-benefit">
+            <span class="why-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H12v17H5.5A2.5 2.5 0 0 0 3 22z"></path><path d="M21 5.5A2.5 2.5 0 0 0 18.5 3H12v17h6.5A2.5 2.5 0 0 1 21 22z"></path><path d="M6.5 7H9M6.5 10H9m6 0h2.5"></path></svg></span>
+            <div><h3>Church and event tools built in.</h3><p>Scripture, lyrics, announcements, service countdowns and Now Ministering overlays come with the app—no plugins to find and set up.</p></div>
+          </article>
+          <article class="why-benefit">
+            <span class="why-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"></rect><path d="M10 18h4M10 7l5 3-5 3z"></path></svg></span>
+            <div><h3>Run the show from a phone or tablet.</h3><p>Control the production from your device. LivCast Director switches between up to four camera channels and provides a Go Live control.</p></div>
+          </article>
+          <article class="why-benefit">
+            <span class="why-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.5"></circle><circle cx="19" cy="5" r="2.5"></circle><circle cx="19" cy="19" r="2.5"></circle><path d="m7.3 10.8 9.4-4.6M7.3 13.2l9.4 4.6"></path></svg></span>
+            <div><h3>Cameras anywhere, even over the Internet.</h3><p>Bring in a remote camera through Tailscale, a secure private network. A Tailscale account is required.</p></div>
+          </article>
+        </div>
+
+        <div class="why-comparisons">
+          <h3 class="why-comparison-heading">Built for the whole service.</h3>
+          <p class="why-comparison-subheading">Here is the standard workflow each platform is known for, and the specific church-production edge LivCast Studio adds.</p>
+          <div class="why-comparison-grid">
+            <article class="why-comparison-card">
+              <h3><button class="why-comparison-toggle" id="why-obs-toggle" type="button" aria-expanded="true" aria-controls="why-obs-details"><span>LivCast vs OBS Studio</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></h3>
+              <div class="why-comparison-body" id="why-obs-details" role="region" aria-labelledby="why-obs-toggle">
+                <dl class="why-comparison-details">
+                  <div><dt>What OBS Studio is</dt><dd>Free, open-source scene-based production with camera and media sources, Studio Mode preview, streaming, local recording, filters and transitions.</dd></div>
+                  <div><dt>LivCast Studio edge · Scripture</dt><dd>Search the offline KJV and show a verse beside live video from inside Studio. The service team can bring scripture into the program without building a separate scene or presentation workflow.</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="why-comparison-card">
+              <h3><button class="why-comparison-toggle" id="why-prism-toggle" type="button" aria-expanded="true" aria-controls="why-prism-details"><span>LivCast vs PRISM Live Studio</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></h3>
+              <div class="why-comparison-body" id="why-prism-details" role="region" aria-labelledby="why-prism-toggle">
+                <dl class="why-comparison-details">
+                  <div><dt>What PRISM Live Studio is</dt><dd>Desktop and mobile streaming with scenes, templates, widgets, chat and creator effects; desktop multistreaming and horizontal-plus-vertical output are also available.</dd></div>
+                  <div><dt>LivCast Studio edge · Camera connections</dt><dd>Bring up to four Android cameras into Studio over Wi-Fi, USB (ADB) or Tailscale, then direct them from a phone. Ultra Plus also connects supported DSLR, cinema and HD cameras directly over HDMI or USB-C; some HDMI setups need compatible capture equipment.</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="why-comparison-card">
+              <h3><button class="why-comparison-toggle" id="why-streamlabs-toggle" type="button" aria-expanded="true" aria-controls="why-streamlabs-details"><span>LivCast vs Streamlabs</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></h3>
+              <div class="why-comparison-body" id="why-streamlabs-details" role="region" aria-labelledby="why-streamlabs-toggle">
+                <dl class="why-comparison-details">
+                  <div><dt>What Streamlabs is</dt><dd>Desktop scenes, recording, alerts, widgets and overlays; its free plan includes dual output, while Ultra adds multistreaming and a larger theme library.</dd></div>
+                  <div><dt>LivCast Studio edge · RTMP output</dt><dd>Send the Program to up to six RTMP destinations. LivCast encodes the show once, lets each destination reconnect independently, and shows local encoder and connection health while you stream.</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="why-comparison-card">
+              <h3><button class="why-comparison-toggle" id="why-vmix-toggle" type="button" aria-expanded="true" aria-controls="why-vmix-details"><span>LivCast vs vMix</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></h3>
+              <div class="why-comparison-body" id="why-vmix-details" role="region" aria-labelledby="why-vmix-toggle">
+                <dl class="why-comparison-details">
+                  <div><dt>What vMix is</dt><dd>Multi-input live production with camera, NDI and media sources, recording, overlays, remote guest calls and editions that include 4K and instant replay.</dd></div>
+                  <div><dt>LivCast Studio edge · Service slides</dt><dd>Run lyrics and announcements as editable slide decks in Scribes, ready to bring into the live service. This gives the worship team a dedicated presentation workflow inside the production studio.</dd></div>
+                </dl>
+              </div>
+            </article>
+          </div>
+          <p class="why-compare-note">Feature summaries: <a href="https://obsproject.com/kb/OBS-Studio-Overview" target="_blank" rel="noopener noreferrer">OBS</a> · <a href="https://prismlive.com/en_us/desktop.html" target="_blank" rel="noopener noreferrer">PRISM</a> · <a href="https://streamlabs.com/ultra" target="_blank" rel="noopener noreferrer">Streamlabs</a> · <a href="https://www.vmix.com/software/features.aspx" target="_blank" rel="noopener noreferrer">vMix</a>. Competitor feature pages checked December 2026; features and plan limits can change. Product names are trademarks of their respective owners.</p>
+        </div>
+
+        <div class="why-livcast-actions">
+          <a class="button" href="#mini-pro">Try LivCast Mini Lite (free)</a>
+          <a class="button outline" href="#livcast-download">Download LivCast Studio</a>
+        </div>
+        <p class="why-origin-note">Made in Malawi by Afrisoft Group. Built to bring people closer.</p>
+      </div>
+    </section>
+    <script>
+      (()=>{
+        const mobile=matchMedia('(max-width:700px)');
+        const toggles=[...document.querySelectorAll('.why-comparison-toggle')];
+        function syncComparisonPanels(isMobile){
+          toggles.forEach(toggle=>{
+            const panel=document.getElementById(toggle.getAttribute('aria-controls'));
+            toggle.setAttribute('aria-expanded',String(!isMobile));
+            panel.hidden=isMobile;
+          });
+        }
+        toggles.forEach(toggle=>{
+          toggle.addEventListener('click',()=>{
+            const expanded=toggle.getAttribute('aria-expanded')==='true';
+            toggle.setAttribute('aria-expanded',String(!expanded));
+            document.getElementById(toggle.getAttribute('aria-controls')).hidden=expanded;
+          });
+        });
+        syncComparisonPanels(mobile.matches);
+        mobile.addEventListener('change',event=>syncComparisonPanels(event.matches));
+      })();
+    </script>
   </main>
   <footer class="footer"><div class="shell"><div class="footer-bottom"><a class="brand" href="#top"><img src="assets/livcast-logo.png" alt="LivCast"></a><nav class="footer-products" aria-label="Products"><a href="#studio">LivCast Studio</a><a href="#mini-pro">LivCast Mini Pro</a></nav>  <a class="footer-community-link" href="https://chat.whatsapp.com/Ht6ePNMoHxuERBm84HO4Bh" target="_blank" rel="noopener noreferrer" aria-label="Join the LivCast Community WhatsApp group"><img src="assets/whatsapp-community-icon.png" alt=""> <span>Join LivCast Community</span></a><a class="youtube-link" href="https://www.youtube.com/channel/UCRL4EVR-IULfQy4XwHM9nAQ" target="_blank" rel="noopener noreferrer" aria-label="Visit the LIVCAST YouTube channel" title="LIVCAST on YouTube"><img src="assets/youtube-icon.png" alt=""></a>  <span>© <span id="year"></span> Afrisoft Group</span><nav class="footer-legals" aria-label="Legal"><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/refunds">Refunds</a><a href="/contact">Contact</a></nav>  <span class="footer-company">Afrisoft Group · [[COMPANY_ADDRESS]] · [[SUPPORT_EMAIL]]<br>Payments for international orders are processed by our Merchant of Record, Paddle.com.</span></div></div></footer>
   <dialog class="image-viewer" aria-label="Screenshot preview">
