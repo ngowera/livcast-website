@@ -188,7 +188,21 @@
     .mini-pro-gallery figure{min-width:0;margin:0}
     .phone-frame{max-width:150px;margin:0 auto;padding:5px;overflow:hidden;border:2px solid #26352a;border-radius:16px;background:#182016;box-shadow:0 6px 16px #17201d20}
     .phone-frame img{width:100%;aspect-ratio:9/16;border-radius:11px;object-fit:cover}
+    .mini-camera-gallery .phone-frame img{aspect-ratio:9/20;object-fit:contain;background:#111}
+    .mini-director-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .mini-director-gallery .phone-frame{max-width:none;padding:4px;border-radius:10px}
+    .mini-director-gallery .phone-frame img{aspect-ratio:20/9;border-radius:6px;object-fit:cover;background:#111}
     .mini-pro-gallery figcaption{margin-top:7px;color:#626c5c;font-size:10px;line-height:1.45;text-align:center;overflow-wrap:anywhere}
+    .gallery-image-button{display:block;width:100%;font:inherit;color:inherit;text-align:inherit;cursor:zoom-in}
+    .gallery-image-button:focus-visible{outline:3px solid #596e49;outline-offset:4px}
+    .image-viewer{width:fit-content;max-width:96vw;max-height:96vh;padding:56px 16px 16px;border:1px solid #ffffff3d;border-radius:10px;background:#0b0d0df2;color:#fff;box-shadow:0 20px 70px #000b;overflow:auto}
+    .image-viewer::backdrop{background:#000c}
+    .image-viewer img{display:block;width:auto;height:auto;max-width:calc(96vw - 32px);max-height:calc(94vh - 125px);margin:0 auto;object-fit:contain;border-radius:4px}
+    .image-viewer-caption{margin:10px 0 0;color:#e3e5dc;font-size:13px;text-align:center}
+    .image-viewer-close{position:absolute;top:10px;right:10px;display:grid;width:40px;height:40px;place-items:center;border:1px solid #ffffff55;border-radius:50%;background:#141713;color:#fff;font-size:18px;cursor:pointer}
+    .image-viewer-close:hover,.image-viewer-close:focus-visible{background:#303a2b}
+    @media(max-width:600px){.image-viewer{width:100vw;max-width:100vw;max-height:100dvh;padding:62px 12px 16px;border-radius:0}.image-viewer img{max-width:calc(100vw - 24px);max-height:calc(100dvh - 125px)}}
+    @media(prefers-reduced-motion:reduce){.gallery-image-button{transition:none}}
     .mini-pro-plans{margin-top:62px;padding:28px;border:1px solid #d5ddcf;border-radius:14px;background:#f8faf6}
     .mini-pro-plans-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}
     .mini-pro-plans-head h3{margin:0;font-size:clamp(27px,4vw,40px)}
@@ -266,14 +280,14 @@
               <li><strong>RAW photos:</strong> DNG capture up to 4000x3000.</li>
               <li><strong>Team connection:</strong> microphone on/off and built-in chat with the Director. QR connect to LivCast Desktop by Wi-Fi, mobile data or USB, or connect to a Director by Wi-Fi or the Internet via Tailscale.</li>
             </ul>
-            <div class="mini-pro-gallery" aria-label="LivCast Camera screenshots">
-              <figure data-screenshot="/assets/mini-pro/mini-camera-resolution.jpg"><div class="phone-frame"><img src="/assets/mini-pro/screenshot-placeholder.svg" alt="Placeholder for mini-camera-resolution.jpg: sensor resolution list up to 4K" loading="lazy"></div><figcaption>mini-camera-resolution.jpg · Resolution</figcaption></figure>
-              <figure data-screenshot="/assets/mini-pro/mini-camera-exposure.jpg"><div class="phone-frame"><img src="/assets/mini-pro/screenshot-placeholder.svg" alt="Placeholder for mini-camera-exposure.jpg: manual exposure, white balance, stabilization and noise reduction" loading="lazy"></div><figcaption>mini-camera-exposure.jpg · Exposure</figcaption></figure>
-              <figure data-screenshot="/assets/mini-pro/mini-camera-color-geometry.jpg"><div class="phone-frame"><img src="/assets/mini-pro/screenshot-placeholder.svg" alt="Placeholder for mini-camera-color-geometry.jpg: color and geometry controls" loading="lazy"></div><figcaption>mini-camera-color-geometry.jpg · Color and geometry</figcaption></figure>
-              <figure data-screenshot="/assets/mini-pro/mini-camera-quick.jpg"><div class="phone-frame"><img src="/assets/mini-pro/screenshot-placeholder.svg" alt="Placeholder for mini-camera-quick.jpg: torch, autofocus, mirror and zoom quick panel" loading="lazy"></div><figcaption>mini-camera-quick.jpg · Quick controls</figcaption></figure>
-              <figure data-screenshot="/assets/mini-pro/mini-camera-encoding-raw.jpg"><div class="phone-frame"><img src="/assets/mini-pro/screenshot-placeholder.svg" alt="Placeholder for mini-camera-encoding-raw.jpg: video encoding and RAW DNG options" loading="lazy"></div><figcaption>mini-camera-encoding-raw.jpg · Encoding and RAW</figcaption></figure>
-              <figure data-screenshot="/assets/mini-pro/mini-camera-lens-zoom.jpg"><div class="phone-frame"><img src="/assets/mini-pro/screenshot-placeholder.svg" alt="Placeholder for mini-camera-lens-zoom.jpg: lens selection and zoom" loading="lazy"></div><figcaption>mini-camera-lens-zoom.jpg · Lens and zoom</figcaption></figure>
-              <figure data-screenshot="/assets/mini-pro/mini-camera-connect.jpg"><div class="phone-frame"><img src="/assets/mini-pro/screenshot-placeholder.svg" alt="Placeholder for mini-camera-connect.jpg: Desktop, Director via Tailscale and QR connection options" loading="lazy"></div><figcaption>mini-camera-connect.jpg · Connect</figcaption></figure>
+            <div class="mini-pro-gallery mini-camera-gallery" aria-label="LivCast Camera screenshots">
+              <figure><button class="phone-frame gallery-image-button" type="button"><img src="/assets/mini-pro/mini-camera-resolution.jpg" alt="LivCast Camera video sensor resolution options, including 4K" loading="lazy"></button><figcaption>Resolution</figcaption></figure>
+              <figure><button class="phone-frame gallery-image-button" type="button"><img src="/assets/mini-pro/mini-camera-exposure.jpg" alt="LivCast Camera exposure, white balance and stabilization controls" loading="lazy"></button><figcaption>Exposure</figcaption></figure>
+              <figure><button class="phone-frame gallery-image-button" type="button"><img src="/assets/mini-pro/mini-camera-color-geometry.jpg" alt="LivCast Camera geometry, color, detail and background controls" loading="lazy"></button><figcaption>Color and geometry</figcaption></figure>
+              <figure><button class="phone-frame gallery-image-button" type="button"><img src="/assets/mini-pro/mini-camera-quick.jpg" alt="LivCast Camera quick controls for autofocus, mirror, orientation and image adjustments" loading="lazy"></button><figcaption>Quick controls</figcaption></figure>
+              <figure><button class="phone-frame gallery-image-button" type="button"><img src="/assets/mini-pro/mini-camera-encoding-raw.jpg" alt="LivCast Camera video encoding formats and RAW photo options" loading="lazy"></button><figcaption>Encoding and RAW</figcaption></figure>
+              <figure><button class="phone-frame gallery-image-button" type="button"><img src="/assets/mini-pro/mini-camera-lens-zoom.jpg" alt="LivCast Camera lens selection, zoom and focus controls" loading="lazy"></button><figcaption>Lens and zoom</figcaption></figure>
+              <figure><button class="phone-frame gallery-image-button" type="button"><img src="/assets/mini-pro/mini-camera-connect.jpg" alt="LivCast Camera connection options for LivCast Desktop and LivCast Mobile Director" loading="lazy"></button><figcaption>Connect</figcaption></figure>
             </div>
           </article>
           <article class="mini-pro-feature-panel">
@@ -289,10 +303,9 @@
               <li>Works with remote cameras over the Internet through Tailscale.</li>
             </ul>
             <div class="mini-pro-gallery mini-director-gallery" aria-label="LivCast Director screenshots">
-              <figure data-screenshot="/assets/mini-pro/mini-director-channels.jpg"><div class="phone-frame"><img src="/assets/mini-pro/screenshot-placeholder.svg" alt="Placeholder for mini-director-channels.jpg: four camera channels and monitor" loading="lazy"></div><figcaption>mini-director-channels.jpg · Camera channels</figcaption></figure>
-              <figure data-screenshot="/assets/mini-pro/mini-director-overlays.jpg"><div class="phone-frame"><img src="/assets/mini-pro/screenshot-placeholder.svg" alt="Placeholder for mini-director-overlays.jpg: countdown, ticker, speaker and outro overlays" loading="lazy"></div><figcaption>mini-director-overlays.jpg · Overlays</figcaption></figure>
-              <figure data-screenshot="/assets/mini-pro/mini-director-scripture.jpg"><div class="phone-frame"><img src="/assets/mini-pro/screenshot-placeholder.svg" alt="Placeholder for mini-director-scripture.jpg: Scripture picker and verse on screen" loading="lazy"></div><figcaption>mini-director-scripture.jpg · Scripture</figcaption></figure>
-              <figure data-screenshot="/assets/mini-pro/mini-director-announcements.jpg"><div class="phone-frame"><img src="/assets/mini-pro/screenshot-placeholder.svg" alt="Placeholder for mini-director-announcements.jpg: announcements editor" loading="lazy"></div><figcaption>mini-director-announcements.jpg · Announcements</figcaption></figure>
+              <figure><button class="phone-frame gallery-image-button" type="button"><img src="/assets/mini-pro/mini-director-channels.jpg" alt="LivCast Director monitor with four available camera channels" loading="lazy"></button><figcaption>Camera channels</figcaption></figure>
+              <figure><button class="phone-frame gallery-image-button" type="button"><img src="/assets/mini-pro/mini-director-overlays.jpg" alt="LivCast Director overlay gallery with a service countdown and ready-made overlays" loading="lazy"></button><figcaption>Service overlays</figcaption></figure>
+              <figure><button class="phone-frame gallery-image-button" type="button"><img src="/assets/mini-pro/mini-director-scripture.jpg" alt="LivCast Director Scripture controls showing Psalm 3:4 on the program monitor" loading="lazy"></button><figcaption>Scripture</figcaption></figure>
             </div>
           </article>
         </div>
@@ -306,7 +319,7 @@
               <a class="button mini-lite-download" href="[[MINI_PRO_DOWNLOAD_URL]]">Download Mini Lite</a>
             </article>
             <article class="mini-plan-card">
-              <p class="mini-pro-eyebrow">Mini Camera</p><h4 class="mini-plan-price" data-price-mwk="MK [[MINI_CAMERA_MWK]]" data-price-usd="$6 USD">$6 USD</h4>
+              <p class="mini-pro-eyebrow">Mini Camera</p><h4 class="mini-plan-price" data-price-mwk="MK 10,000" data-price-usd="$6 USD">$6 USD</h4>
               <p>Full LivCast Camera: up to 4K, 9 to 30 fps, manual ISO and exposure, HEVC and uncompressed output, RAW DNG, and QR connect over Wi-Fi, USB, mobile data and Tailscale.</p>
               <div class="mini-buyer-email"><label for="mini-camera-email">Email for receipt and activation</label><input id="mini-camera-email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
               <a class="button mini-mwk-buy" href="mailto:[[SUPPORT_EMAIL]]?subject=LivCast%20Mini%20Camera%20purchase">Pay in kwacha</a>
@@ -314,7 +327,7 @@
               <p class="mini-checkout-status" aria-live="polite"></p>
             </article>
             <article class="mini-plan-card best-value">
-              <span class="best-value-label">Best value</span><p class="mini-pro-eyebrow">Mini Director</p><h4 class="mini-plan-price" data-price-mwk="MK [[MINI_DIRECTOR_MWK]]" data-price-usd="$10 USD">$10 USD</h4>
+              <span class="best-value-label">Best value</span><p class="mini-pro-eyebrow">Mini Director</p><h4 class="mini-plan-price" data-price-mwk="MK 18,000" data-price-usd="$10 USD">$10 USD</h4>
               <p>Everything in Mini Camera, plus the full LivCast Director: 4 channels, overlays, scripture, announcements, lyrics and Go Live.</p>
               <div class="mini-buyer-email"><label for="mini-director-email">Email for receipt and activation</label><input id="mini-director-email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
               <a class="button mini-mwk-buy" href="mailto:[[SUPPORT_EMAIL]]?subject=LivCast%20Mini%20Director%20purchase">Pay in kwacha</a>
@@ -380,6 +393,11 @@
     <section class="section about-livcast" id="about-livcast"><div class="shell"><p class="eyebrow">Made in Malawi. Built to bring people closer.</p><h2>Local creativity, shared with the world.</h2><p class="about-livcast-copy">LIVCAST is a project by Afrisoft Group, a Malawian technology company. Over eight months of focused work, the team shaped LIVCAST into a stable live-production platform—bringing together mobile cameras, thoughtful direction and streaming tools so more communities can share their moments. The work is organized across dedicated departments, with each team contributing its skills to one shared vision: making meaningful live experiences easier to create and access.</p></div></section>
   </main>
   <footer class="footer"><div class="shell"><div class="footer-bottom"><a class="brand" href="#top"><img src="assets/livcast-logo.png" alt="LivCast"></a><nav class="footer-products" aria-label="Products"><a href="#studio">LivCast Studio</a><a href="#mini-pro">LivCast Mini Pro</a></nav>  <a class="footer-community-link" href="https://chat.whatsapp.com/Ht6ePNMoHxuERBm84HO4Bh" target="_blank" rel="noopener noreferrer" aria-label="Join the LivCast Community WhatsApp group"><img src="assets/whatsapp-community-icon.png" alt=""> <span>Join LivCast Community</span></a><a class="youtube-link" href="https://www.youtube.com/channel/UCRL4EVR-IULfQy4XwHM9nAQ" target="_blank" rel="noopener noreferrer" aria-label="Visit the LIVCAST YouTube channel" title="LIVCAST on YouTube"><img src="assets/youtube-icon.png" alt=""></a>  <span>© <span id="year"></span> Afrisoft Group</span><nav class="footer-legals" aria-label="Legal"><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/refunds">Refunds</a><a href="/contact">Contact</a></nav>  <span class="footer-company">Afrisoft Group · [[COMPANY_ADDRESS]] · [[SUPPORT_EMAIL]]<br>Payments for international orders are processed by our Merchant of Record, Paddle.com.</span></div></div></footer>
+  <dialog class="image-viewer" aria-label="Screenshot preview">
+    <button class="image-viewer-close" type="button" aria-label="Close image preview"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <img alt="">
+    <p class="image-viewer-caption"></p>
+  </dialog>
   <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
   <script src="paddle-checkout.js"></script>
   <script>
@@ -456,6 +474,35 @@
       }
       document.querySelectorAll('[data-currency]').forEach(button=>button.addEventListener('click',()=>setCurrency(button.dataset.currency)));
       setCurrency(saved==='usd'?'usd':'mwk');
+    })();
+    (()=>{
+      const viewer=document.querySelector('.image-viewer');
+      const preview=viewer.querySelector('img');
+      const caption=viewer.querySelector('.image-viewer-caption');
+      const closeButton=viewer.querySelector('.image-viewer-close');
+      let trigger=null;
+      document.querySelectorAll('.mini-pro-gallery .gallery-image-button').forEach(button=>{
+        button.addEventListener('click',()=>{
+          const image=button.querySelector('img');
+          trigger=button;
+          preview.src=image.currentSrc||image.src;
+          preview.alt=image.alt;
+          caption.textContent=button.closest('figure').querySelector('figcaption').textContent;
+          viewer.showModal();
+          closeButton.focus();
+        });
+      });
+      closeButton.addEventListener('click',()=>viewer.close());
+      viewer.addEventListener('click',event=>{
+        if(event.target===viewer)viewer.close();
+      });
+      document.addEventListener('keydown',event=>{
+        if(event.key==='Escape'&&viewer.open){
+          event.preventDefault();
+          viewer.close();
+        }
+      });
+      viewer.addEventListener('close',()=>trigger?.focus());
     })();
     document.querySelector('#year').textContent=new Date().getFullYear();
   </script>
