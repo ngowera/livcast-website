@@ -8,7 +8,7 @@ The landing page is organized as a production story: the reason to share a momen
 - A current Studio program screenshot now appears prominently just below the hero. The four supporting screenshots remain in the one-at-a-time workflow section; the pairing screenshot is cropped to remove its QR code.
 - The older unused app screenshots have been removed from `assets/`.
 - Copy sticks to the current workflow and avoids unsupported claims about resolution, destination count, or operating-system support.
-- The donation card provides separate PayChangu checkout links for USD and MWK contributions, supplied by the user.
+- The donation card provides the PayChangu checkout link for USD contributions, supplied by the user.
 
 ## Distribution
 

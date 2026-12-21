@@ -2,12 +2,7 @@
   const config = {
     environment: "[[PADDLE_ENV]]",
     token: "[[PADDLE_CLIENT_TOKEN_SANDBOX]]",
-    priceIds: {
-      ultra: "[[PRICE_ID_ULTRA]]",
-      ultra_plus: "[[PRICE_ID_ULTRA_PLUS]]",
-      mini_camera: "[[PRICE_ID_MINI_CAMERA]]",
-      mini_director: "[[PRICE_ID_MINI_DIRECTOR]]"
-    },
+    priceId: "[[PRICE_ID_LIVCAST_PRO_MONTHLY]]",
     successUrl: "https://livcast.afrisoft.online/thank-you"
   };
   let pendingCheckout = null;
@@ -48,13 +43,8 @@
     }
   });
 
-  window.buyPlan = function (priceId, planName) {
-    const miniPlan = planName === "mini_camera" || planName === "mini_director";
-    const emailSelector = planName === "ultra_plus" ? "#buyer-email-plus"
-      : planName === "mini_camera" ? "#mini-camera-email"
-      : planName === "mini_director" ? "#mini-director-email"
-      : "#buyer-email";
-    const emailInput = document.querySelector(emailSelector);
+  window.buyPlan = function () {
+    const emailInput = document.querySelector("#buyer-email");
     const email = emailInput ? emailInput.value.trim() : "";
     if (!email) {
       emailInput && emailInput.focus();
@@ -65,16 +55,14 @@
       emailInput.reportValidity();
       return;
     }
-    const selectedPriceId = config.priceIds[planName] || priceId;
     pendingCheckout = {
       email,
-      status: emailInput.closest(miniPlan ? ".mini-plan-card" : ".plan-card")
-        .querySelector(miniPlan ? ".mini-checkout-status" : ".checkout-status")
+      status: emailInput.closest(".plan-card").querySelector(".checkout-status")
     };
     Paddle.Checkout.open({
-      items: [{ priceId: selectedPriceId, quantity: 1 }],
+      items: [{ priceId: config.priceId, quantity: 1 }],
       customer: { email: email },
-      customData: { plan: planName, email: email },
+      customData: { plan: "livcast_pro", email: email },
       settings: {
         displayMode: "overlay",
         theme: "dark",

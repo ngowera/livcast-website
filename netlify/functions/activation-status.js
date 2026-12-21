@@ -21,6 +21,16 @@ exports.handler = async function (event) {
     });
     const result = await response.json();
     const plan = result.result;
+    if (plan === "livcast_pro") {
+      return {
+        statusCode: 200,
+        headers: { "Cache-Control": "no-store" },
+        body: JSON.stringify({
+          plan,
+          entitlements: ["mini_camera", "mini_director", "ultra", "ultra_plus"]
+        })
+      };
+    }
     if (plan === "mini_director") {
       return {
         statusCode: 200,

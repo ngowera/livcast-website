@@ -10,6 +10,10 @@ function timingSafeEqualHex(expected, supplied) {
   }
 }
 
+function activationKey(email) {
+  return "activation:" + crypto.createHash("sha256").update(email.trim().toLowerCase()).digest("hex");
+}
+
 async function redisCommand(method, path, body) {
   const base = process.env.UPSTASH_REDIS_REST_URL;
   const token = process.env.UPSTASH_REDIS_REST_TOKEN;
@@ -53,17 +57,52 @@ exports.handler = async function (event) {
       const data = payload.data || {};
       const email = data.custom_data && data.custom_data.email;
       const plan = data.custom_data && data.custom_data.plan;
-      if (email && ["ultra", "ultra_plus", "mini_camera", "mini_director"].includes(plan)) {
-        const key = "activation:" + crypto.createHash("sha256").update(email.trim().toLowerCase()).digest("hex");
+      if (email && ["ultra", "ultra_plus", "mini_camera", "mini_director", "livcast_pro"].includes(plan)) {
+        const key = activationKey(email);
+        const subscriptionId = data.subscription_id || "";
         await redisCommand("POST", "/hset/" + key, {
           plan,
           email: email.trim().toLowerCase(),
           transaction_id: data.id || "",
           customer_id: data.customer_id || "",
+          subscription_id: subscriptionId,
+          subscription_status: subscriptionId ? "active" : "",
           amount: data.details && data.details.totals ? data.details.totals.total : "",
           currency: data.currency_code || "",
           updated_at: new Date().toISOString()
         });
+        if (subscriptionId) {
+          await redisCommand("POST", "/set/" + encodeURIComponent("subscription:" + subscriptionId), [key]);
+        }
+      }
+    }
+
+    if (payload.event_type.startsWith("subscription.")) {
+      const data = payload.data || {};
+      const subscriptionId = data.id || "";
+      if (subscriptionId) {
+        const mapping = await redisCommand("POST", "/get/" + encodeURIComponent("subscription:" + subscriptionId));
+        const email = data.custom_data && data.custom_data.email;
+        const key = mapping.result || (email ? activationKey(email) : "");
+        if (key) {
+          if (!mapping.result) {
+            await redisCommand("POST", "/set/" + encodeURIComponent("subscription:" + subscriptionId), [key]);
+          }
+          const [currentSubscription, currentPlan] = await Promise.all([
+            redisCommand("POST", "/hget/" + key + "/subscription_id"),
+            redisCommand("POST", "/hget/" + key + "/plan")
+          ]);
+          const status = String(data.status || (payload.event_type === "subscription.canceled" ? "canceled" : "")).toLowerCase();
+          const active = status === "active" || status === "trialing";
+          const resumed = ["subscription.activated", "subscription.resumed", "subscription.trialing"].includes(payload.event_type);
+          if (currentSubscription.result === subscriptionId && (currentPlan.result === "livcast_pro" || (active && resumed))) {
+            await redisCommand("POST", "/hset/" + key, {
+              plan: active ? "livcast_pro" : "basic",
+              subscription_status: status,
+              updated_at: new Date().toISOString()
+            });
+          }
+        }
       }
     }
 
@@ -74,7 +113,7 @@ exports.handler = async function (event) {
       if (status === "approved" && kind.includes("refund")) {
         const email = data.custom_data && data.custom_data.email;
         if (email) {
-          const key = "activation:" + crypto.createHash("sha256").update(email.trim().toLowerCase()).digest("hex");
+          const key = activationKey(email);
           await redisCommand("POST", "/hset/" + key, { plan: "basic", email: email.trim().toLowerCase(), updated_at: new Date().toISOString() });
         }
       }
