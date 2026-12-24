@@ -53,10 +53,9 @@ entitlements before launch; their source code is not present in this website rep
 
 ## Downloads
 
-Place the actual installers at:
+Mini Pro download badges link to Uptodown. The Windows Studio installer links directly to
+Google Drive from `index.html` and `thank-you/index.html`; update both links when replacing
+the installer.
 
-- `downloads/LivCast-Mini-Pro.apk`
-- `downloads/LivCast-Studio-Setup.exe`
-
-The download section must retain the version, size and SHA-256 metadata and those values
-must match the files uploaded. Generate a checksum with `sha256sum <file>`.
+Keep the homepage version, size and SHA-256 metadata matched to the linked installer.
+Generate a checksum with `sha256sum <file>`.
