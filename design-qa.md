@@ -4,12 +4,12 @@ The landing page is organized as a production story: the reason to share a momen
 
 ## Product copy and imagery
 
-- Product names are LivCast Mini (Android) and LivCast Studio (desktop).
+- Product names are LivCast Mini Pro, LivCast Camera, LivCast Director, LivCast Studio, and LivCast Pro Bundle.
 - A current Studio program screenshot now appears prominently just below the hero. The four supporting screenshots remain in the one-at-a-time workflow section; the pairing screenshot is cropped to remove its QR code.
 - The older unused app screenshots have been removed from `assets/`.
 - Copy sticks to the current workflow and avoids unsupported claims about resolution, destination count, or operating-system support.
-- The donation card provides the PayChangu checkout link for USD contributions, supplied by the user.
+- The landing page no longer has a donation card; the footer groups official downloads, press links, comparisons, and legal pages.
 
 ## Distribution
 
-No verified app package links are configured on the site yet. Add the release URLs before adding download buttons.
+The Windows Studio download links to the verified `LivCast-Studio-Windows.zip` GitHub release asset. Mini Pro download badges link to Uptodown.
