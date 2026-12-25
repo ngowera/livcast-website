@@ -13,9 +13,8 @@ The Netlify Paddle webhook and activation endpoints remain legacy code and are n
 
 ## Downloads
 
-Mini Pro download badges link to Uptodown. The Windows Studio installer links directly to
-Google Drive from `index.html` and `thank-you/index.html`; update both links when replacing
-the installer.
-
-Keep the homepage version, size and SHA-256 metadata matched to the linked installer.
-Generate a checksum with `sha256sum <file>`.
+Mini Pro download badges link to Uptodown. The Windows Studio ZIP is published as the
+`LivCast-Studio-Windows.zip` asset in the GitHub `release` release and linked from both
+`index.html` and `thank-you/index.html`. The current asset is 272,195,801 bytes
+(272.2 MB) with SHA-256
+`e3cec00d9f2ab3989ec2b82883666647f52633ec1d5d7a31aff6fb3b4be7ad7c`.
